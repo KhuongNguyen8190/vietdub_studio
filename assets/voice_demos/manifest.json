@@ -1,0 +1,231 @@
+{
+  "vi-VN-HoaiMyNeural": [
+    {
+      "file": "vi-VN-HoaiMyNeural_1.wav",
+      "text": "Xin chào mọi người nha, hôm nay mình thử nghe giọng lồng tiếng tự nhiên này xem có hợp với video không nhé!",
+      "duration_sec": 6.5
+    },
+    {
+      "file": "vi-VN-HoaiMyNeural_2.wav",
+      "text": "Nói thiệt là giọng đọc này nghe ấm áp, rõ chữ và có nhịp nghỉ thoải mái như người Việt đang trò chuyện vậy đó.",
+      "duration_sec": 6.5
+    },
+    {
+      "file": "vi-VN-HoaiMyNeural_3.wav",
+      "text": "Trời ơi, không ngờ câu chuyện lại có cú bẻ lái bất ngờ đến thế! Mọi người cùng xem tiếp chuyện gì xảy ra nha.",
+      "duration_sec": 7.94
+    }
+  ],
+  "vi-VN-NamMinhNeural": [
+    {
+      "file": "vi-VN-NamMinhNeural_1.wav",
+      "text": "Xin chào mọi người nha, hôm nay mình thử nghe giọng lồng tiếng tự nhiên này xem có hợp với video không nhé!",
+      "duration_sec": 6.19
+    },
+    {
+      "file": "vi-VN-NamMinhNeural_2.wav",
+      "text": "Nói thiệt là giọng đọc này nghe ấm áp, rõ chữ và có nhịp nghỉ thoải mái như người Việt đang trò chuyện vậy đó.",
+      "duration_sec": 6.65
+    },
+    {
+      "file": "vi-VN-NamMinhNeural_3.wav",
+      "text": "Trời ơi, không ngờ câu chuyện lại có cú bẻ lái bất ngờ đến thế! Mọi người cùng xem tiếp chuyện gì xảy ra nha.",
+      "duration_sec": 7.94
+    }
+  ],
+  "vi-VN-HoaiMyNeural#funny": [
+    {
+      "file": "vi-VN-HoaiMyNeural_funny_1.wav",
+      "text": "Ha ha, chào mọi người nha! Trời đất ơi, nghe giọng lầy lội này xong đảm bảo xem video cười xỉu luôn á!",
+      "duration_sec": 7.32
+    },
+    {
+      "file": "vi-VN-HoaiMyNeural_funny_2.wav",
+      "text": "Haizz... tưởng gì khó chứ cái này dễ ợt! Hì hì, thử dùng giọng hài hước này lồng tiếng Douyin xem có dính không nè!",
+      "duration_sec": 7.49
+    },
+    {
+      "file": "vi-VN-HoaiMyNeural_funny_3.wav",
+      "text": "Ủa alo? Giọng này nghe vừa duyên vừa bựa phết đấy, ha ha, chốt đơn luôn khỏi cần suy nghĩ nhiều nha!",
+      "duration_sec": 6.94
+    }
+  ],
+  "vi-VN-NamMinhNeural#funny": [
+    {
+      "file": "vi-VN-NamMinhNeural_funny_1.wav",
+      "text": "Ha ha, chào mọi người nha! Trời đất ơi, nghe giọng lầy lội này xong đảm bảo xem video cười xỉu luôn á!",
+      "duration_sec": 7.37
+    },
+    {
+      "file": "vi-VN-NamMinhNeural_funny_2.wav",
+      "text": "Haizz... tưởng gì khó chứ cái này dễ ợt! Hì hì, thử dùng giọng hài hước này lồng tiếng Douyin xem có dính không nè!",
+      "duration_sec": 6.96
+    },
+    {
+      "file": "vi-VN-NamMinhNeural_funny_3.wav",
+      "text": "Ủa alo? Giọng này nghe vừa duyên vừa bựa phết đấy, ha ha, chốt đơn luôn khỏi cần suy nghĩ nhiều nha!",
+      "duration_sec": 6.77
+    }
+  ],
+  "Hải Đăng": [
+    {
+      "file": "vn_real_00.wav",
+      "text": "Bạn cầm khúc cây, và ném vào bãi cỏ xanh tươi rậm rạp ở đằng xa.",
+      "duration_sec": 4.52
+    }
+  ],
+  "Mai Anh": [
+    {
+      "file": "vn_real_05.wav",
+      "text": "Chúng ta có thể áp dụng logic tương tự với người khác.",
+      "duration_sec": 3.07
+    }
+  ],
+  "Ngọc Huyền": [
+    {
+      "file": "vn_real_06.wav",
+      "text": "Xin chào mọi người, đây là giọng mẫu Ngọc Huyền truyền cảm.",
+      "duration_sec": 4.52
+    }
+  ],
+  "Thiện Minh": [
+    {
+      "file": "vn_real_01.wav",
+      "text": "Anh chỉ muốn được nhìn nhận như là một huấn luyện viên.",
+      "duration_sec": 2.65
+    }
+  ],
+  "Minh Đức": [
+    {
+      "file": "vn_real_02.wav",
+      "text": "Trên thực tế, các nghi ngờ đã bắt đầu xuất hiện.",
+      "duration_sec": 3.63
+    }
+  ],
+  "Thùy Dung": [
+    {
+      "file": "vn_real_07.wav",
+      "text": "Nuôi con theo phong cách Do Thái, không chỉ tốt cho đứa trẻ, mà còn tốt cho cả các bậc cha mẹ.",
+      "duration_sec": 6.14
+    }
+  ],
+  "Trúc Ly": [
+    {
+      "file": "vn_real_08.wav",
+      "text": "Tết là dịp mọi người háo hức đón chào một năm mới với nhiều hy vọng và mong ước.",
+      "duration_sec": 4.01
+    }
+  ],
+  "Adam bựa": [
+    {
+      "file": "vn_real_03.wav",
+      "text": "Đến cuối thế kỷ 19, ngành đánh bắt cá được thương mại hóa.",
+      "duration_sec": 3.43
+    }
+  ],
+  "Kim Thanh": [
+    {
+      "file": "vn_real_09.wav",
+      "text": "Ví dụ 2, tính trung bình của dãy số.",
+      "duration_sec": 2.47
+    }
+  ],
+  "Quang Sơn": [
+    {
+      "file": "vn_real_04.wav",
+      "text": "Cậu có nhìn thấy không?",
+      "duration_sec": 1.19
+    }
+  ],
+  "Ngọc Trân": [
+    {
+      "file": "vn_real_10.wav",
+      "text": "Trong phòng rất tù mù, nên có thể dễ dàng che dấu nó.",
+      "duration_sec": 3.64
+    }
+  ],
+  "BV074_streaming": [
+    {
+      "file": "tk_BV074_streaming_1.wav",
+      "text": "Xin chào mọi người nha, hôm nay mình thử nghe giọng lồng tiếng tự nhiên này xem có hợp với video không nhé!",
+      "duration_sec": 4.97
+    },
+    {
+      "file": "tk_BV074_streaming_2.wav",
+      "text": "Nói thiệt là giọng đọc này nghe ấm áp, rõ chữ và có nhịp nghỉ thoải mái như người Việt đang trò chuyện vậy đó.",
+      "duration_sec": 4.94
+    }
+  ],
+  "BV075_streaming": [
+    {
+      "file": "tk_BV075_streaming_1.wav",
+      "text": "Xin chào mọi người nha, hôm nay mình thử nghe giọng lồng tiếng tự nhiên này xem có hợp với video không nhé!",
+      "duration_sec": 5.33
+    },
+    {
+      "file": "tk_BV075_streaming_2.wav",
+      "text": "Nói thiệt là giọng đọc này nghe ấm áp, rõ chữ và có nhịp nghỉ thoải mái như người Việt đang trò chuyện vậy đó.",
+      "duration_sec": 5.33
+    }
+  ],
+  "BV421_vivn_streaming": [
+    {
+      "file": "tk_BV421_vivn_streaming_1.wav",
+      "text": "Xin chào mọi người nha, hôm nay mình thử nghe giọng lồng tiếng tự nhiên này xem có hợp với video không nhé!",
+      "duration_sec": 5.09
+    },
+    {
+      "file": "tk_BV421_vivn_streaming_2.wav",
+      "text": "Nói thiệt là giọng đọc này nghe ấm áp, rõ chữ và có nhịp nghỉ thoải mái như người Việt đang trò chuyện vậy đó.",
+      "duration_sec": 4.94
+    }
+  ],
+  "BV560_streaming": [
+    {
+      "file": "tk_BV560_streaming_1.wav",
+      "text": "Xin chào mọi người nha, hôm nay mình thử nghe giọng lồng tiếng tự nhiên này xem có hợp với video không nhé!",
+      "duration_sec": 4.37
+    },
+    {
+      "file": "tk_BV560_streaming_2.wav",
+      "text": "Nói thiệt là giọng đọc này nghe ấm áp, rõ chữ và có nhịp nghỉ thoải mái như người Việt đang trò chuyện vậy đó.",
+      "duration_sec": 4.58
+    }
+  ],
+  "BV562_streaming": [
+    {
+      "file": "tk_BV562_streaming_1.wav",
+      "text": "Xin chào mọi người nha, hôm nay mình thử nghe giọng lồng tiếng tự nhiên này xem có hợp với video không nhé!",
+      "duration_sec": 5.35
+    },
+    {
+      "file": "tk_BV562_streaming_2.wav",
+      "text": "Nói thiệt là giọng đọc này nghe ấm áp, rõ chữ và có nhịp nghỉ thoải mái như người Việt đang trò chuyện vậy đó.",
+      "duration_sec": 5.3
+    }
+  ],
+  "gtts-vi-female": [
+    {
+      "file": "gtts-vi-female_1.wav",
+      "text": "Xin chào mọi người nha, hôm nay mình thử nghe giọng lồng tiếng tự nhiên này xem có hợp với video không nhé!",
+      "duration_sec": 7.58
+    },
+    {
+      "file": "gtts-vi-female_2.wav",
+      "text": "Nói thiệt là giọng đọc này nghe ấm áp, rõ chữ và có nhịp nghỉ thoải mái như người Việt đang trò chuyện vậy đó.",
+      "duration_sec": 8.11
+    }
+  ],
+  "gtts-vi-funny": [
+    {
+      "file": "gtts-vi-funny_1.wav",
+      "text": "Ha ha, chào mọi người nha! Trời đất ơi, nghe giọng lầy lội này xong đảm bảo xem video cười xỉu luôn á!",
+      "duration_sec": 7.74
+    },
+    {
+      "file": "gtts-vi-funny_2.wav",
+      "text": "Haizz... tưởng gì khó chứ cái này dễ ợt! Hì hì, thử dùng giọng hài hước này lồng tiếng Douyin xem có dính không nè!",
+      "duration_sec": 8.49
+    }
+  ]
+}

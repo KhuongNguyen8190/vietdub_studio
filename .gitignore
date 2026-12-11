@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+
+# Workspace Cache & Outputs
+workspace/cache/
+workspace/exports/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.ass
+*.srt
+
+# Third-party cloned repos & binaries
+third_party/
+bin/*.dll
+bin/*.exe
+
+# Build & Installer artifacts
+build/
+dist/
+Uninstall.exe
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

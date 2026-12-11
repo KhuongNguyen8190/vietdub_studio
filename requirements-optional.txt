@@ -1,0 +1,4 @@
+# Heavy optional ML packages (install separately on GPU / dedicated setups)
+audio-separator>=0.24.0
+demucs>=4.0.1
+opentimelineio>=0.17.0
